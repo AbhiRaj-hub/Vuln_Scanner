@@ -9,7 +9,6 @@ A professional, modular vulnerability scanner that performs domain resolution, p
 - ✅ **Port Scanning** - Multi-threaded port scanning for speed
 - ✅ **Vulnerability Checks** - Detects 15+ security issues
 - ✅ **CSV Export** - Exports results to CSV format
-- ✅ **Modular Design** - Clean separation of concerns
 
 ### Detected Vulnerabilities
 
@@ -82,7 +81,6 @@ python main.py example.com --ports common --output scan_results.csv
 | `-p, --ports` | Port specification: "common", "all", "1-1000", "80,443" | common |
 | `-o, --output` | Export results to CSV file | None |
 | `-t, --threads` | Number of scanning threads | 50 |
-| `--no-vuln-check` | Skip vulnerability checks (port scan only) | False |
 
 ## 🏗️ Architecture
 
@@ -366,3 +364,4 @@ For issues or questions:
 1. Check this README
 2. Review module docstrings
 3. Test with `--no-vuln-check` to isolate issues
+
