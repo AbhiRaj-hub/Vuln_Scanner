@@ -35,7 +35,7 @@ pip install requests
 ### Quick Start
 ```bash
 # Clone or download the project
-cd vuln_scanner_modular
+cd Vuln_scanner
 
 # Run a scan
 python main.py example.com
